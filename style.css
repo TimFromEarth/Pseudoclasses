@@ -1,0 +1,48 @@
+/* Псевдокласс :hover работает при наведении курсора мыши на элемент */
+.btn:hover {
+    background-color: #45a049;
+}
+/* Отменяю стадартные границы браузера */
+input {
+    outline: none;
+}
+/* Псевдокласс :focus применяется при фокусировке на элементе */
+.input:focus {
+    border-color: #45a049;
+}
+/* Псевдокласс :first-child применяется к первому элементу в контексте родителя */
+li:first-child {
+    color: red;
+}
+/* Псевдокласс :last-child применяется к последнему элементу в контексте родителя */
+li:last-child {
+    color: blue;
+}
+/* Ссылка при наведении курсора мыши меняет цвет */
+.block-1 a:hover {
+    color: green;
+}
+/* Цвет границы input меняет цвет в фокусе */
+.block-1 input:focus {
+    border-color: green;
+}
+ /* Первый абзац в div с жирным начертанием */
+.block-1 p:first-child {
+    font-weight: bold;
+}
+/* Последний абзац в div с курсивным начертанием */
+.block-1 p:last-child {
+    font-style: italic;
+}
+/* Нечетные абзацы в div с красным цветом */
+.block-1 p:nth-child(odd) {
+    color: red;
+}
+/* Первый дочерний span в block-2 при наведении меняет цвет на фиолетовый */
+.block-2 span:first-child:hover {
+    color: purple;
+}
+/* Последний input в block-2 при фокусировке меняет цвет границы на оранжевый */
+.block-2 input:last-child:focus {
+    border-color: orange;
+}
